@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<h1>Hello from my CI/CD pipeline!</h1><p>Built by Jenkins, deployed by Terraform, running in Docker.</p>"
+    return "<h1>Hello from my AUTOMATED pipeline!</h1><p>Built by Jenkins, deployed by Terraform, running in Docker.</p>"
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
